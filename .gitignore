@@ -1,0 +1,14 @@
+# 构建产物
+bin/
+*.exe
+*.dll
+
+# 第三方 UVSC SDK（请从 Keil 安装目录获取）
+reference/
+
+# 日志
+*.log
+*.log.*
+
+# 临时
+*.tmp
